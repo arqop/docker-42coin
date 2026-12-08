@@ -1,0 +1,6 @@
+.git
+.github
+42coin-data
+data
+**/*.dat
+**/*.log
